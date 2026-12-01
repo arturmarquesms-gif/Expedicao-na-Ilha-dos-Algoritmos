@@ -53,7 +53,13 @@ void processarCasa(Jogo *j)
         strncpy(j->mensagem, "Jogador afetado pelo dano", TAM_MSG - 1);
         break;
     case 'E':
+        j->mapa[j->linhaJ][j->colunaJ] = '.'; 
+         j->linhaJ = 1;
+         j->colunaJ = 1;
+    
         strncpy(j->mensagem, "Evento da dupla", TAM_MSG - 1);
+         
+    
         break;
     case 'S':
         if (j->cristais < j->minimoCristais)
